@@ -5,7 +5,6 @@ import android.graphics.Color;
 import android.os.Bundle;
 import android.view.Gravity;
 import android.view.View;
-import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
@@ -21,7 +20,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(Color.rgb(16, 24, 39));
 
         TextView eyebrow = new TextView(this);
-        eyebrow.setText("CYBERSECURITY TRAINING DEMO");
+        eyebrow.setText("THIS IS A HACK");
         eyebrow.setTextColor(Color.rgb(128, 203, 196));
         eyebrow.setTextSize(14);
         eyebrow.setGravity(Gravity.CENTER);
@@ -42,11 +41,6 @@ public class MainActivity extends Activity {
         message.setTextSize(17);
         message.setGravity(Gravity.CENTER);
         add(root, message, 0, dp(30));
-
-        Button exit = new Button(this);
-        exit.setText(getString(R.string.exit_demo));
-        exit.setOnClickListener(v -> finish());
-        add(root, exit, 0, 0);
 
         setContentView(root);
     }
