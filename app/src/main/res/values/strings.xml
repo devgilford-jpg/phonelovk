@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">HelloBrother</string>
+    <string name="screen_title">DEVICE LOCKED\n(SIMULATION)</string>
+    <string name="screen_message">This is a harmless visual demonstration only. Your phone is not locked, no files are changed, and no payment is requested.</string>
+    <string name="exit_demo">EXIT DEMO</string>
+</resources>

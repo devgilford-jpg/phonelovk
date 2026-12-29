@@ -1,0 +1,1 @@
+Layout is created in MainActivity in Java to keep this starter project minimal.
